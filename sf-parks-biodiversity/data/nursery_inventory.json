@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -28,7 +28,8 @@
       "heronshead"
     ],
     "Aristolochia californica": [
-      "oaktown"
+      "oaktown",
+      "heronshead"
     ],
     "Armeria maritima": [
       "oaktown",
@@ -214,6 +215,7 @@
     ],
     "Festuca californica": [
       "heronshead",
+      "missionblue",
       "larnerseeds"
     ],
     "Festuca idahoensis": [
