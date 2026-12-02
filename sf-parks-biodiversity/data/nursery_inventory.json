@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -28,7 +28,6 @@
       "heronshead"
     ],
     "Aristolochia californica": [
-      "oaktown",
       "heronshead"
     ],
     "Armeria maritima": [
@@ -106,6 +105,9 @@
       "oaktown",
       "larnerseeds"
     ],
+    "Cirsium occidentale": [
+      "larnerseeds"
+    ],
     "Clarkia amoena": [
       "heronshead",
       "larnerseeds"
@@ -133,6 +135,9 @@
       "oaktown",
       "missionblue"
     ],
+    "Corylus cornuta": [
+      "oaktown"
+    ],
     "Danthonia californica": [
       "oaktown",
       "heronshead",
@@ -149,6 +154,7 @@
       "heronshead"
     ],
     "Diplacus aurantiacus": [
+      "oaktown",
       "missionblue",
       "larnerseeds"
     ],
@@ -267,6 +273,7 @@
       "larnerseeds"
     ],
     "Heteromeles arbutifolia": [
+      "oaktown",
       "heronshead",
       "missionblue",
       "larnerseeds"
@@ -287,6 +294,7 @@
       "missionblue"
     ],
     "Iris douglasiana": [
+      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
@@ -353,6 +361,7 @@
       "larnerseeds"
     ],
     "Monardella villosa": [
+      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
@@ -398,7 +407,6 @@
       "heronshead"
     ],
     "Prunella vulgaris": [
-      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
@@ -442,6 +450,9 @@
       "heronshead",
       "missionblue"
     ],
+    "Rosa californica": [
+      "oaktown"
+    ],
     "Rubus parviflorus": [
       "oaktown",
       "heronshead",
@@ -461,7 +472,6 @@
       "oaktown"
     ],
     "Salvia spathacea": [
-      "oaktown",
       "heronshead"
     ],
     "Sambucus nigra": [
@@ -516,7 +526,11 @@
       "oaktown",
       "larnerseeds"
     ],
+    "Symphoricarpos albus": [
+      "oaktown"
+    ],
     "Symphyotrichum chilense": [
+      "oaktown",
       "missionblue",
       "larnerseeds"
     ],
@@ -542,9 +556,6 @@
     ],
     "Trifolium wormskioldii": [
       "missionblue",
-      "larnerseeds"
-    ],
-    "Triteleia laxa": [
       "larnerseeds"
     ],
     "Urtica dioica": [
