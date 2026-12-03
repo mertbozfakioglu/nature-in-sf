@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -85,6 +85,7 @@
       "larnerseeds"
     ],
     "Carex tumulicola": [
+      "oaktown",
       "heronshead"
     ],
     "Castilleja exserta": [
@@ -562,7 +563,6 @@
       "oaktown"
     ],
     "Vaccinium ovatum": [
-      "oaktown",
       "heronshead"
     ],
     "Viola adunca": [
