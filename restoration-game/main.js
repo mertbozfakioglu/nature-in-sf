@@ -29,10 +29,16 @@
   let particles = [];
   let drops = [], ripples = [];
 
+  // The iOS app provides NativeStore (a file in Application Support); browsers use localStorage.
+  const store = window.NativeStore || {
+    get: (key) => localStorage.getItem(key),
+    set: (key, v) => localStorage.setItem(key, v)
+  };
   function load() {
-    try { const s = localStorage.getItem(SAVE_KEY); return s ? new Sim(s) : null; } catch (e) { return null; }
+    try { const s = store.get(SAVE_KEY); return s ? new Sim(s) : null; } catch (e) { return null; }
   }
-  function save() { try { localStorage.setItem(SAVE_KEY, sim.serialize()); } catch (e) { /* storage full or blocked */ } }
+  function save() { try { store.set(SAVE_KEY, sim.serialize()); } catch (e) { /* storage full or blocked */ } }
+  window.__saveNow = save;
   setInterval(save, 5000);
   addEventListener('pagehide', save);
   document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
@@ -110,8 +116,11 @@
   };
 
   /* ---------------- haptics ---------------- */
-  const canVibrate = 'vibrate' in navigator;
+  // The iOS app provides NativeHaptics (Core Haptics); Android browsers get navigator.vibrate.
+  const NH = window.NativeHaptics;
+  const canVibrate = !NH && 'vibrate' in navigator;
   function vibeHold(durMs, st) {
+    if (NH) { NH.hold(durMs, st); return; }
     if (!canVibrate) return;
     // pulse train: stronger plants -> longer pulses, shorter gaps; builds toward the end
     const pat = [];
@@ -125,8 +134,9 @@
     }
     navigator.vibrate(pat);
   }
-  function vibeStop() { if (canVibrate) navigator.vibrate(0); }
-  function vibePop(st) { if (canVibrate) navigator.vibrate([Math.round(25 + 70 * st)]); }
+  function vibeStop() { if (NH) NH.stop(); else if (canVibrate) navigator.vibrate(0); }
+  function vibePop(st) { if (NH) NH.pop(st); else if (canVibrate) navigator.vibrate([Math.round(25 + 70 * st)]); }
+  function vibeTick() { if (NH) NH.tap(); }
 
   /* ---------------- static layer ----------------
      Soil and plants are painted into a back buffer a few milliseconds per
@@ -262,6 +272,7 @@
     if (identify && (held < 450 || pl.type !== 'mouse')) {
       const [sx, sy] = toScreen(pl.p.x, pl.p.y - pl.p.r);
       showLabel(describe(pl.p), sx, sy, 3200);
+      vibeTick();
     }
   }
 
@@ -531,7 +542,7 @@
   };
   $('begin').onclick = () => {
     $('intro').classList.remove('open');
-    try { localStorage.setItem(SAVE_KEY + '-intro', '1'); } catch (e) { /* ignore */ }
+    try { store.set(SAVE_KEY + '-intro', '1'); } catch (e) { /* ignore */ }
     setPaused(false);
   };
 
@@ -565,7 +576,7 @@
   resize();
   hud();
   let seen = false;
-  try { seen = !!localStorage.getItem(SAVE_KEY + '-intro'); } catch (e) { /* ignore */ }
+  try { seen = !!store.get(SAVE_KEY + '-intro'); } catch (e) { /* ignore */ }
   if (seen) setPaused(false); else $('intro').classList.add('open');
   requestAnimationFrame((t) => { last = t; frame(t); });
 })();

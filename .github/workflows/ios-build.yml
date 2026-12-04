@@ -1,0 +1,49 @@
+name: iOS app build
+
+on:
+  push:
+    paths:
+      - 'ios/**'
+      - 'restoration-game/**'
+      - '.github/workflows/ios-build.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode version
+        run: xcodebuild -version
+
+      - name: Build for the iOS Simulator
+        run: |
+          xcodebuild -project ios/FootstepsOfSpring.xcodeproj \
+            -target FootstepsOfSpring \
+            -sdk iphonesimulator -configuration Debug \
+            SYMROOT="$PWD/build" CODE_SIGNING_ALLOWED=NO build
+
+      - name: Launch in a simulator and screenshot
+        run: |
+          APP="build/Debug-iphonesimulator/FootstepsOfSpring.app"
+          ls "$APP" "$APP/restoration-game"
+          TYPE=$(xcrun simctl list devicetypes | grep -m1 -oE 'com.apple.CoreSimulator.SimDeviceType.iPhone-1[0-9]( Pro)?' | head -1)
+          TYPE=${TYPE:-com.apple.CoreSimulator.SimDeviceType.iPhone-16}
+          UDID=$(xcrun simctl create ci-phone "$TYPE")
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl launch "$UDID" io.github.natureinsf.FootstepsOfSpring
+          sleep 12
+          mkdir -p shots
+          xcrun simctl io "$UDID" screenshot shots/launch.png
+          xcrun simctl terminate "$UDID" io.github.natureinsf.FootstepsOfSpring
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: simulator-screenshots
+          path: shots/
+          if-no-files-found: ignore

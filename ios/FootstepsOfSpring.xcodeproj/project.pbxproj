@@ -1,0 +1,281 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F5A000000000000000000002 /* FootstepsOfSpringApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A000000000000000000001 /* FootstepsOfSpringApp.swift */; };
+		F5A000000000000000000004 /* GameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A000000000000000000003 /* GameController.swift */; };
+		F5A000000000000000000006 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A000000000000000000005 /* Haptics.swift */; };
+		F5A000000000000000000008 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A000000000000000000007 /* Store.swift */; };
+		F5A00000000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F5A000000000000000000009 /* Assets.xcassets */; };
+		F5A00000000000000000000D /* restoration-game in Resources */ = {isa = PBXBuildFile; fileRef = F5A00000000000000000000C /* restoration-game */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F5A00000000000000000000E /* FootstepsOfSpring.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FootstepsOfSpring.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5A000000000000000000001 /* FootstepsOfSpringApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FootstepsOfSpringApp.swift; sourceTree = "<group>"; };
+		F5A000000000000000000003 /* GameController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameController.swift; sourceTree = "<group>"; };
+		F5A000000000000000000005 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		F5A000000000000000000007 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		F5A000000000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F5A00000000000000000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F5A00000000000000000000C /* restoration-game */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "restoration-game"; path = "../restoration-game"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F5A000000000000000000013 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F5A00000000000000000000F = {
+			isa = PBXGroup;
+			children = (
+				F5A000000000000000000010 /* FootstepsOfSpring */,
+				F5A00000000000000000000C /* restoration-game */,
+				F5A000000000000000000011 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F5A000000000000000000011 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5A00000000000000000000E /* FootstepsOfSpring.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F5A000000000000000000010 /* FootstepsOfSpring */ = {
+			isa = PBXGroup;
+			children = (
+				F5A000000000000000000001 /* FootstepsOfSpringApp.swift */,
+				F5A000000000000000000003 /* GameController.swift */,
+				F5A000000000000000000005 /* Haptics.swift */,
+				F5A000000000000000000007 /* Store.swift */,
+				F5A000000000000000000009 /* Assets.xcassets */,
+				F5A00000000000000000000B /* Info.plist */,
+			);
+			path = FootstepsOfSpring;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F5A000000000000000000015 /* FootstepsOfSpring */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5A00000000000000000001C /* Build configuration list for PBXNativeTarget "FootstepsOfSpring" */;
+			buildPhases = (
+				F5A000000000000000000012 /* Sources */,
+				F5A000000000000000000013 /* Frameworks */,
+				F5A000000000000000000014 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FootstepsOfSpring;
+			productName = FootstepsOfSpring;
+			productReference = F5A00000000000000000000E /* FootstepsOfSpring.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F5A000000000000000000016 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F5A000000000000000000015 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F5A00000000000000000001B /* Build configuration list for PBXProject "FootstepsOfSpring" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F5A00000000000000000000F;
+			productRefGroup = F5A000000000000000000011 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F5A000000000000000000015 /* FootstepsOfSpring */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F5A000000000000000000014 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5A00000000000000000000A /* Assets.xcassets in Resources */,
+				F5A00000000000000000000D /* restoration-game in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F5A000000000000000000012 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5A000000000000000000002 /* FootstepsOfSpringApp.swift in Sources */,
+				F5A000000000000000000004 /* GameController.swift in Sources */,
+				F5A000000000000000000006 /* Haptics.swift in Sources */,
+				F5A000000000000000000008 /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F5A000000000000000000017 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F5A000000000000000000018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F5A000000000000000000019 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FootstepsOfSpring/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Footsteps of Spring";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.simulation-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.natureinsf.FootstepsOfSpring";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F5A00000000000000000001A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FootstepsOfSpring/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Footsteps of Spring";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.simulation-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.natureinsf.FootstepsOfSpring";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F5A00000000000000000001B /* Build configuration list for PBXProject "FootstepsOfSpring" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A000000000000000000017 /* Debug */,
+				F5A000000000000000000018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5A00000000000000000001C /* Build configuration list for PBXNativeTarget "FootstepsOfSpring" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A000000000000000000019 /* Debug */,
+				F5A00000000000000000001A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F5A000000000000000000016 /* Project object */;
+}
