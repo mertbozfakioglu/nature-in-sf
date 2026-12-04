@@ -13,7 +13,7 @@ final class GameController: NSObject, ObservableObject, WKScriptMessageHandler {
     private func makeWebView() -> WKWebView {
         let config = WKWebViewConfiguration()
         config.allowsInlineMediaPlayback = true
-        config.mediaTypesPlaybackRequiringUserAction = []
+        config.mediaTypesRequiringUserActionForPlayback = []
 
         let content = WKUserContentController()
         content.addUserScript(WKUserScript(source: bridgeScript(),
