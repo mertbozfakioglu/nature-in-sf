@@ -36,9 +36,15 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$APP"
           xcrun simctl launch "$UDID" io.github.natureinsf.FootstepsOfSpring
-          sleep 12
           mkdir -p shots
-          xcrun simctl io "$UDID" screenshot shots/launch.png
+          sleep 15
+          xcrun simctl io "$UDID" screenshot shots/launch-15s.png
+          sleep 30
+          xcrun simctl io "$UDID" screenshot shots/launch-45s.png
+          xcrun simctl spawn "$UDID" log show --last 3m --style compact \
+            --predicate 'eventMessage CONTAINS "[Footsteps]" OR (process == "FootstepsOfSpring" AND messageType == error)' \
+            > shots/app-log.txt || true
+          cat shots/app-log.txt
           xcrun simctl terminate "$UDID" io.github.natureinsf.FootstepsOfSpring
 
       - uses: actions/upload-artifact@v4

@@ -3,7 +3,7 @@ import WebKit
 
 /// Hosts the web game (bundled from ../restoration-game) and bridges it to native
 /// haptics and file storage.
-final class GameController: NSObject, ObservableObject, WKScriptMessageHandler {
+final class GameController: NSObject, ObservableObject, WKScriptMessageHandler, WKNavigationDelegate {
     let haptics = Haptics()
     let store = Store()
     private(set) lazy var webView: WKWebView = makeWebView()
@@ -21,6 +21,7 @@ final class GameController: NSObject, ObservableObject, WKScriptMessageHandler {
                                            forMainFrameOnly: true))
         content.add(self, name: "haptics")
         content.add(self, name: "store")
+        content.add(self, name: "log")
         config.userContentController = content
 
         let web = WKWebView(frame: .zero, configuration: config)
@@ -31,12 +32,16 @@ final class GameController: NSObject, ObservableObject, WKScriptMessageHandler {
         web.scrollView.bounces = false
         web.scrollView.contentInsetAdjustmentBehavior = .never
         web.allowsLinkPreview = false
+        web.navigationDelegate = self
         #if DEBUG
         if #available(iOS 16.4, *) { web.isInspectable = true }
         #endif
 
         if let index = Bundle.main.url(forResource: "index", withExtension: "html", subdirectory: "restoration-game") {
+            NSLog("[Footsteps] loading %@", index.path)
             web.loadFileURL(index, allowingReadAccessTo: index.deletingLastPathComponent())
+        } else {
+            NSLog("[Footsteps] restoration-game/index.html is missing from the app bundle")
         }
         return web
     }
@@ -46,6 +51,12 @@ final class GameController: NSObject, ObservableObject, WKScriptMessageHandler {
         """
         (function () {
           var post = function (name, msg) { window.webkit.messageHandlers[name].postMessage(msg); };
+          window.addEventListener('error', function (e) {
+            post('log', 'JS error: ' + e.message + ' at ' + e.filename + ':' + e.lineno);
+          });
+          window.addEventListener('load', function () {
+            post('log', 'page ready ' + innerWidth + 'x' + innerHeight);
+          });
           var data = \(store.json());
           window.NativeStore = {
             get: function (k) { return Object.prototype.hasOwnProperty.call(data, k) ? data[k] : null; },
@@ -62,6 +73,10 @@ final class GameController: NSObject, ObservableObject, WKScriptMessageHandler {
     }
 
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {
+        if message.name == "log" {
+            NSLog("[Footsteps] %@", String(describing: message.body))
+            return
+        }
         guard let body = message.body as? [String: Any] else { return }
         switch message.name {
         case "haptics":
@@ -81,6 +96,26 @@ final class GameController: NSObject, ObservableObject, WKScriptMessageHandler {
             }
         default: break
         }
+    }
+
+    // MARK: navigation
+
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+        NSLog("[Footsteps] page loaded")
+    }
+
+    func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) {
+        NSLog("[Footsteps] load failed: %@", error.localizedDescription)
+    }
+
+    func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
+        NSLog("[Footsteps] load failed: %@", error.localizedDescription)
+    }
+
+    /// iOS may kill the web content process in the background; bring the game back.
+    func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
+        NSLog("[Footsteps] web content process terminated; reloading")
+        webView.reload()
     }
 
     func saveNow() {
