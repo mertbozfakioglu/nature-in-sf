@@ -518,8 +518,14 @@
   }
   $('guide').onclick = openGuide;
   $('closeGuide').onclick = () => { $('guideModal').classList.remove('open'); setPaused(wasPaused); };
+  let resetArmed = 0;
   $('reset').onclick = () => {
-    if (!confirm('Start over with a fresh, weedy plot? Your current plot will be lost.')) return;
+    if (!resetArmed) {
+      $('reset').textContent = 'Tap again — this plot will be lost';
+      resetArmed = setTimeout(() => { resetArmed = 0; $('reset').textContent = 'Start a new plot'; }, 4000);
+      return;
+    }
+    clearTimeout(resetArmed); resetArmed = 0; $('reset').textContent = 'Start a new plot';
     sim = new Sim(); save(); job = null; renderNow();
     $('guideModal').classList.remove('open'); setPaused(false);
   };
