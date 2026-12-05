@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -284,6 +284,7 @@
       "heronshead"
     ],
     "Holodiscus discolor": [
+      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
@@ -562,6 +563,7 @@
       "oaktown"
     ],
     "Vaccinium ovatum": [
+      "oaktown",
       "heronshead"
     ],
     "Viola adunca": [
