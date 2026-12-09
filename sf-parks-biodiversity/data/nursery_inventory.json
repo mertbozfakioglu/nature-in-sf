@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -100,10 +100,10 @@
       "larnerseeds"
     ],
     "Chlorogalum pomeridianum": [
-      "oaktown",
       "larnerseeds"
     ],
     "Cirsium occidentale": [
+      "oaktown",
       "larnerseeds"
     ],
     "Clarkia amoena": [
@@ -118,6 +118,9 @@
     ],
     "Claytonia perfoliata": [
       "larnerseeds"
+    ],
+    "Clinopodium douglasii": [
+      "missionblue"
     ],
     "Collinsia heterophylla": [
       "heronshead",
@@ -230,10 +233,12 @@
     ],
     "Fragaria chiloensis": [
       "oaktown",
-      "heronshead"
+      "heronshead",
+      "missionblue"
     ],
     "Fragaria vesca": [
-      "oaktown"
+      "oaktown",
+      "missionblue"
     ],
     "Frangula californica": [
       "oaktown"
@@ -249,7 +254,8 @@
       "larnerseeds"
     ],
     "Grindelia hirsutula": [
-      "heronshead"
+      "heronshead",
+      "missionblue"
     ],
     "Grindelia stricta": [
       "oaktown",
@@ -406,6 +412,9 @@
       "oaktown",
       "heronshead"
     ],
+    "Prunus virginiana": [
+      "oaktown"
+    ],
     "Pseudognaphalium californicum": [
       "oaktown"
     ],
@@ -480,7 +489,8 @@
       "larnerseeds"
     ],
     "Sedum spathulifolium": [
-      "heronshead"
+      "heronshead",
+      "missionblue"
     ],
     "Sidalcea malviflora": [
       "heronshead"
