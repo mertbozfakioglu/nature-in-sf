@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-11",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -103,8 +103,7 @@
       "larnerseeds"
     ],
     "Cirsium occidentale": [
-      "oaktown",
-      "larnerseeds"
+      "oaktown"
     ],
     "Clarkia amoena": [
       "heronshead",
@@ -170,6 +169,7 @@
       "heronshead"
     ],
     "Elymus glaucus": [
+      "oaktown",
       "larnerseeds"
     ],
     "Elymus multisetus": [
@@ -211,7 +211,6 @@
       "larnerseeds"
     ],
     "Eschscholzia californica": [
-      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
@@ -244,7 +243,6 @@
       "oaktown"
     ],
     "Garrya elliptica": [
-      "oaktown",
       "heronshead"
     ],
     "Gilia capitata": [
@@ -473,6 +471,7 @@
       "oaktown"
     ],
     "Salvia spathacea": [
+      "oaktown",
       "heronshead"
     ],
     "Sambucus nigra": [
