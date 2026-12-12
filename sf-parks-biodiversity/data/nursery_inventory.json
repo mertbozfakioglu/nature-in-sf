@@ -24,6 +24,9 @@
     "Arctostaphylos manzanita": [
       "heronshead"
     ],
+    "Arctostaphylos montana": [
+      "oaktown"
+    ],
     "Aristolochia californica": [
       "heronshead"
     ],
@@ -92,9 +95,6 @@
       "oaktown",
       "heronshead",
       "larnerseeds"
-    ],
-    "Cercocarpus betuloides": [
-      "oaktown"
     ],
     "Chenopodium californicum": [
       "larnerseeds"
@@ -236,7 +236,6 @@
       "missionblue"
     ],
     "Fragaria vesca": [
-      "oaktown",
       "missionblue"
     ],
     "Frangula californica": [
@@ -402,7 +401,6 @@
       "oaktown"
     ],
     "Polystichum munitum": [
-      "oaktown",
       "heronshead"
     ],
     "Prunella vulgaris": [
@@ -412,9 +410,6 @@
     "Prunus ilicifolia": [
       "oaktown",
       "heronshead"
-    ],
-    "Prunus virginiana": [
-      "oaktown"
     ],
     "Pseudognaphalium californicum": [
       "oaktown"
@@ -476,9 +471,6 @@
     "Salvia spathacea": [
       "oaktown",
       "heronshead"
-    ],
-    "Sambucus nigra": [
-      "oaktown"
     ],
     "Sambucus racemosa": [
       "oaktown",
