@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -334,6 +334,9 @@
     ],
     "Lilium pardalinum": [
       "heronshead"
+    ],
+    "Lonicera hispidula": [
+      "oaktown"
     ],
     "Lupinus bicolor": [
       "larnerseeds"
