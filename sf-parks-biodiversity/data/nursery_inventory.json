@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -286,6 +286,7 @@
       "larnerseeds"
     ],
     "Hordeum brachyantherum": [
+      "heronshead",
       "larnerseeds"
     ],
     "Horkelia californica": [
@@ -469,7 +470,6 @@
       "oaktown"
     ],
     "Salvia spathacea": [
-      "oaktown",
       "heronshead"
     ],
     "Sambucus racemosa": [
