@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-15",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -51,7 +51,8 @@
       "larnerseeds"
     ],
     "Asarum caudatum": [
-      "oaktown"
+      "oaktown",
+      "heronshead"
     ],
     "Baccharis pilularis": [
       "oaktown",
@@ -138,6 +139,9 @@
     "Danthonia californica": [
       "oaktown",
       "heronshead",
+      "larnerseeds"
+    ],
+    "Delphinium hesperium": [
       "larnerseeds"
     ],
     "Deschampsia cespitosa": [
