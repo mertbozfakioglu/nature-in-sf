@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -170,7 +170,6 @@
       "oaktown"
     ],
     "Dudleya farinosa": [
-      "oaktown",
       "heronshead"
     ],
     "Elymus glaucus": [
@@ -241,6 +240,7 @@
       "missionblue"
     ],
     "Fragaria vesca": [
+      "oaktown",
       "missionblue"
     ],
     "Frangula californica": [
@@ -338,9 +338,6 @@
     "Lilium pardalinum": [
       "heronshead"
     ],
-    "Lonicera hispidula": [
-      "oaktown"
-    ],
     "Lupinus bicolor": [
       "larnerseeds"
     ],
@@ -396,9 +393,6 @@
       "larnerseeds"
     ],
     "Plantago subnuda": [
-      "larnerseeds"
-    ],
-    "Platystemon californicus": [
       "larnerseeds"
     ],
     "Polypodium glycyrrhiza": [
@@ -474,6 +468,7 @@
       "oaktown"
     ],
     "Salvia spathacea": [
+      "oaktown",
       "heronshead"
     ],
     "Sambucus racemosa": [
@@ -482,6 +477,7 @@
       "missionblue"
     ],
     "Scrophularia californica": [
+      "oaktown",
       "heronshead",
       "missionblue",
       "larnerseeds"
@@ -530,6 +526,9 @@
       "larnerseeds"
     ],
     "Symphoricarpos albus": [
+      "oaktown"
+    ],
+    "Symphoricarpos mollis": [
       "oaktown"
     ],
     "Symphyotrichum chilense": [
