@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -142,9 +142,6 @@
       "heronshead",
       "larnerseeds"
     ],
-    "Delphinium hesperium": [
-      "larnerseeds"
-    ],
     "Deschampsia cespitosa": [
       "heronshead",
       "larnerseeds"
@@ -222,8 +219,7 @@
       "oaktown"
     ],
     "Festuca californica": [
-      "heronshead",
-      "larnerseeds"
+      "heronshead"
     ],
     "Festuca idahoensis": [
       "heronshead",
@@ -529,7 +525,8 @@
       "oaktown"
     ],
     "Symphoricarpos mollis": [
-      "oaktown"
+      "oaktown",
+      "heronshead"
     ],
     "Symphyotrichum chilense": [
       "oaktown",
@@ -541,6 +538,7 @@
     ],
     "Tellima grandiflora": [
       "oaktown",
+      "heronshead",
       "larnerseeds"
     ],
     "Thalictrum fendleri": [
