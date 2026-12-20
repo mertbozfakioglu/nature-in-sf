@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -249,6 +249,7 @@
       "larnerseeds"
     ],
     "Grindelia camporum": [
+      "oaktown",
       "larnerseeds"
     ],
     "Grindelia hirsutula": [
@@ -333,6 +334,9 @@
     ],
     "Lilium pardalinum": [
       "heronshead"
+    ],
+    "Lonicera hispidula": [
+      "oaktown"
     ],
     "Lupinus bicolor": [
       "larnerseeds"
