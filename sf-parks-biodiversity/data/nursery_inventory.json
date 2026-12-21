@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -65,7 +65,6 @@
       "larnerseeds"
     ],
     "Calamagrostis nutkaensis": [
-      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
@@ -131,7 +130,6 @@
       "larnerseeds"
     ],
     "Cornus sericea": [
-      "oaktown",
       "missionblue"
     ],
     "Corylus cornuta": [
@@ -435,7 +433,6 @@
       "oaktown"
     ],
     "Ribes malvaceum": [
-      "oaktown",
       "heronshead"
     ],
     "Ribes menziesii": [
