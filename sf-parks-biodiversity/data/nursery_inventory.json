@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -85,7 +85,6 @@
       "larnerseeds"
     ],
     "Carex tumulicola": [
-      "oaktown",
       "heronshead"
     ],
     "Castilleja exserta": [
@@ -130,6 +129,7 @@
       "larnerseeds"
     ],
     "Cornus sericea": [
+      "oaktown",
       "missionblue"
     ],
     "Corylus cornuta": [
@@ -181,7 +181,6 @@
       "heronshead"
     ],
     "Erigeron glaucus": [
-      "oaktown",
       "heronshead",
       "missionblue",
       "larnerseeds"
@@ -377,9 +376,6 @@
       "missionblue",
       "larnerseeds"
     ],
-    "Pentagramma triangularis": [
-      "oaktown"
-    ],
     "Phacelia californica": [
       "heronshead",
       "larnerseeds"
@@ -392,6 +388,9 @@
     ],
     "Plantago subnuda": [
       "larnerseeds"
+    ],
+    "Polypodium californicum": [
+      "oaktown"
     ],
     "Polypodium glycyrrhiza": [
       "oaktown"
@@ -516,7 +515,6 @@
       "larnerseeds"
     ],
     "Stipa pulchra": [
-      "oaktown",
       "larnerseeds"
     ],
     "Symphoricarpos albus": [
@@ -535,7 +533,6 @@
       "larnerseeds"
     ],
     "Tellima grandiflora": [
-      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
