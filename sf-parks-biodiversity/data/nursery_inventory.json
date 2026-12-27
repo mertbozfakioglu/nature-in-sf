@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -140,6 +140,9 @@
       "heronshead",
       "larnerseeds"
     ],
+    "Delphinium hesperium": [
+      "oaktown"
+    ],
     "Deschampsia cespitosa": [
       "heronshead",
       "larnerseeds"
@@ -202,9 +205,6 @@
       "heronshead",
       "missionblue"
     ],
-    "Erysimum franciscanum": [
-      "larnerseeds"
-    ],
     "Eschscholzia caespitosa": [
       "larnerseeds"
     ],
@@ -219,6 +219,7 @@
       "heronshead"
     ],
     "Festuca idahoensis": [
+      "oaktown",
       "heronshead",
       "larnerseeds"
     ],
@@ -327,6 +328,7 @@
       "heronshead"
     ],
     "Layia platyglossa": [
+      "oaktown",
       "larnerseeds"
     ],
     "Lilium pardalinum": [
@@ -552,6 +554,9 @@
     "Trifolium wormskioldii": [
       "missionblue",
       "larnerseeds"
+    ],
+    "Triteleia laxa": [
+      "oaktown"
     ],
     "Urtica dioica": [
       "oaktown"
