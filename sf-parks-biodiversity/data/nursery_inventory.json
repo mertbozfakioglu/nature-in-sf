@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -201,7 +201,6 @@
       "heronshead"
     ],
     "Eriophyllum staechadifolium": [
-      "oaktown",
       "heronshead",
       "missionblue"
     ],
@@ -401,7 +400,6 @@
       "oaktown"
     ],
     "Polystichum munitum": [
-      "oaktown",
       "heronshead"
     ],
     "Prunella vulgaris": [
@@ -469,7 +467,6 @@
       "oaktown"
     ],
     "Salvia spathacea": [
-      "oaktown",
       "heronshead"
     ],
     "Sambucus racemosa": [
