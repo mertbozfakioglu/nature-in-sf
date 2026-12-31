@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -17,6 +17,9 @@
       "oaktown",
       "heronshead",
       "missionblue"
+    ],
+    "Aquilegia formosa": [
+      "heronshead"
     ],
     "Arbutus menziesii": [
       "heronshead"
@@ -476,7 +479,6 @@
     ],
     "Scrophularia californica": [
       "oaktown",
-      "heronshead",
       "missionblue",
       "larnerseeds"
     ],
@@ -517,6 +519,7 @@
       "larnerseeds"
     ],
     "Stipa pulchra": [
+      "oaktown",
       "larnerseeds"
     ],
     "Symphoricarpos albus": [
@@ -554,6 +557,9 @@
     "Trifolium wormskioldii": [
       "missionblue",
       "larnerseeds"
+    ],
+    "Triteleia hyacinthina": [
+      "oaktown"
     ],
     "Triteleia laxa": [
       "oaktown"
