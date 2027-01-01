@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "bySpecies": {
     "Acer negundo": [
       "oaktown"
@@ -22,6 +22,7 @@
       "heronshead"
     ],
     "Arbutus menziesii": [
+      "oaktown",
       "heronshead"
     ],
     "Arctostaphylos manzanita": [
@@ -243,6 +244,7 @@
       "oaktown"
     ],
     "Garrya elliptica": [
+      "oaktown",
       "heronshead"
     ],
     "Gilia capitata": [
@@ -352,6 +354,7 @@
       "larnerseeds"
     ],
     "Lupinus succulentus": [
+      "oaktown",
       "larnerseeds"
     ],
     "Madia elegans": [
